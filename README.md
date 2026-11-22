@@ -14,62 +14,62 @@
 
 | 接口 | 拿到什么 | 价格 | 编号 |
 |---|---|---|---|
-| [知乎内容搜索](https://dataxapi.com/zh/apis/zhihu/posts/search/) | 按搜索词取一页知乎的回答和文章，可只要其中一种，可按相关、最新或最多赞同排。 | $0.002 一次 | `zhihu.posts.search` |
+| [知乎内容搜索](https://dataxapi.com/zh/apis/zhihu/posts/search/?ref=gh-zhihu-api) | 按搜索词取一页知乎的回答和文章，可只要其中一种，可按相关、最新或最多赞同排。 | $0.002 一次 | `zhihu.posts.search` |
 
 ### 回答
 
 | 接口 | 拿到什么 | 价格 | 编号 |
 |---|---|---|---|
-| [知乎回答评论](https://dataxapi.com/zh/apis/zhihu/answers/comments/list/) | 按回答编号取一页知乎评论：正文、评论者、点赞数、回复数、发布时间、IP 属地。 | $0.002 一次 | `zhihu.answers.comments.list` |
-| [知乎回答详情](https://dataxapi.com/zh/apis/zhihu/answers/get/) | 按回答编号或链接取一条知乎回答：所属问题、正文、作者、发布时间。 | $0.002 一次 | `zhihu.answers.get` |
+| [知乎回答评论](https://dataxapi.com/zh/apis/zhihu/answers/comments/list/?ref=gh-zhihu-api) | 按回答编号取一页知乎评论：正文、评论者、点赞数、回复数、发布时间、IP 属地。 | $0.002 一次 | `zhihu.answers.comments.list` |
+| [知乎回答详情](https://dataxapi.com/zh/apis/zhihu/answers/get/?ref=gh-zhihu-api) | 按回答编号或链接取一条知乎回答：所属问题、正文、作者、发布时间。 | $0.002 一次 | `zhihu.answers.get` |
 
 ### 文章
 
 | 接口 | 拿到什么 | 价格 | 编号 |
 |---|---|---|---|
-| [知乎文章详情](https://dataxapi.com/zh/apis/zhihu/articles/get/) | 按文章编号或链接取一篇知乎专栏文章：标题、正文、作者、赞同数、评论数、话题。 | $0.002 一次 | `zhihu.articles.get` |
+| [知乎文章详情](https://dataxapi.com/zh/apis/zhihu/articles/get/?ref=gh-zhihu-api) | 按文章编号或链接取一篇知乎专栏文章：标题、正文、作者、赞同数、评论数、话题。 | $0.002 一次 | `zhihu.articles.get` |
 
 ### 专栏
 
 | 接口 | 拿到什么 | 价格 | 编号 |
 |---|---|---|---|
-| [知乎专栏文章列表](https://dataxapi.com/zh/apis/zhihu/columns/articles/list/) | 按专栏编号取一页知乎专栏里的文章：标题、正文、作者、发布时间、赞同数、评论数。 | $0.002 一次 | `zhihu.columns.articles.list` |
+| [知乎专栏文章列表](https://dataxapi.com/zh/apis/zhihu/columns/articles/list/?ref=gh-zhihu-api) | 按专栏编号取一页知乎专栏里的文章：标题、正文、作者、发布时间、赞同数、评论数。 | $0.002 一次 | `zhihu.columns.articles.list` |
 
 ### 评论
 
 | 接口 | 拿到什么 | 价格 | 编号 |
 |---|---|---|---|
-| [知乎评论回复](https://dataxapi.com/zh/apis/zhihu/comments/replies/list/) | 按一级评论的编号取一页它下面的回复：正文、回复者、点赞数、回复的是哪一条、IP 属地。 | $0.002 一次 | `zhihu.comments.replies.list` |
+| [知乎评论回复](https://dataxapi.com/zh/apis/zhihu/comments/replies/list/?ref=gh-zhihu-api) | 按一级评论的编号取一页它下面的回复：正文、回复者、点赞数、回复的是哪一条、IP 属地。 | $0.002 一次 | `zhihu.comments.replies.list` |
 
 ### 想法
 
 | 接口 | 拿到什么 | 价格 | 编号 |
 |---|---|---|---|
-| [知乎想法详情](https://dataxapi.com/zh/apis/zhihu/pins/get/) | 按想法编号或链接取一条知乎想法：正文、图片、作者、发布时间、点赞、评论、收藏、转发数。 | $0.002 一次 | `zhihu.pins.get` |
+| [知乎想法详情](https://dataxapi.com/zh/apis/zhihu/pins/get/?ref=gh-zhihu-api) | 按想法编号或链接取一条知乎想法：正文、图片、作者、发布时间、点赞、评论、收藏、转发数。 | $0.002 一次 | `zhihu.pins.get` |
 
 ### 问题
 
 | 接口 | 拿到什么 | 价格 | 编号 |
 |---|---|---|---|
-| [知乎问题回答](https://dataxapi.com/zh/apis/zhihu/questions/answers/list/) | 按问题编号或链接取该知乎问题下排在最前的 20 条回答：正文、作者、赞同数、评论数、收藏数；不翻页。 | $0.002 一次 | `zhihu.questions.answers.list` |
-| [知乎问题详情](https://dataxapi.com/zh/apis/zhihu/questions/get/) | 按问题编号或链接取一个知乎问题：标题、补充说明、提问时间、回答数、关注数、浏览数。 | $0.002 一次 | `zhihu.questions.get` |
+| [知乎问题回答](https://dataxapi.com/zh/apis/zhihu/questions/answers/list/?ref=gh-zhihu-api) | 按问题编号或链接取该知乎问题下排在最前的 20 条回答：正文、作者、赞同数、评论数、收藏数；不翻页。 | $0.002 一次 | `zhihu.questions.answers.list` |
+| [知乎问题详情](https://dataxapi.com/zh/apis/zhihu/questions/get/?ref=gh-zhihu-api) | 按问题编号或链接取一个知乎问题：标题、补充说明、提问时间、回答数、关注数、浏览数。 | $0.002 一次 | `zhihu.questions.get` |
 
 ### 热榜和趋势
 
 | 接口 | 拿到什么 | 价格 | 编号 |
 |---|---|---|---|
-| [知乎热榜](https://dataxapi.com/zh/apis/zhihu/trends/list/) | 取知乎热榜：上榜的问题、名次、热度（约数）、回答数、关注数、提问时间、摘要和配图；编号可直接用来取问题详情。 | $0.002 一次 | `zhihu.trends.list` |
+| [知乎热榜](https://dataxapi.com/zh/apis/zhihu/trends/list/?ref=gh-zhihu-api) | 取知乎热榜：上榜的问题、名次、热度（约数）、回答数、关注数、提问时间、摘要和配图；编号可直接用来取问题详情。 | $0.002 一次 | `zhihu.trends.list` |
 
 ### 账号
 
 | 接口 | 拿到什么 | 价格 | 编号 |
 |---|---|---|---|
-| [知乎用户回答](https://dataxapi.com/zh/apis/zhihu/users/answers/list/) | 按主页地址里的用户名取一页该知乎用户写的回答，从最新的开始。 | $0.002 一次 | `zhihu.users.answers.list` |
-| [知乎用户文章](https://dataxapi.com/zh/apis/zhihu/users/articles/list/) | 按主页地址里的用户名取一页该知乎用户写的专栏文章，从最新的开始。 | $0.002 一次 | `zhihu.users.articles.list` |
-| [知乎用户粉丝列表](https://dataxapi.com/zh/apis/zhihu/users/followers/list/) | 按主页地址里的用户名取一页关注该知乎用户的账号，每页 20 个：显示名、一句话介绍、头像、是不是机构号、粉丝数、回答数、文章数。 | $0.002 一次 | `zhihu.users.followers.list` |
-| [知乎用户资料](https://dataxapi.com/zh/apis/zhihu/users/get/) | 按主页地址里的用户名取知乎用户资料：显示名、一句话介绍、是否认证、是不是机构号、粉丝数、回答数、文章数、IP 属地。 | $0.002 一次 | `zhihu.users.get` |
-| [知乎用户想法](https://dataxapi.com/zh/apis/zhihu/users/pins/list/) | 按主页地址里的用户名取一页该知乎用户发的想法，从最新的开始：正文、图片、发布时间、点赞、评论、收藏、转发数。 | $0.002 一次 | `zhihu.users.pins.list` |
-| [知乎用户搜索](https://dataxapi.com/zh/apis/zhihu/users/search/) | 按搜索词取一页知乎用户：显示名、是否认证、是不是机构号、粉丝数、回答数、文章数、获得的赞同数、最近一次发内容的时间。一句话介绍要看用户资料。 | $0.002 一次 | `zhihu.users.search` |
+| [知乎用户回答](https://dataxapi.com/zh/apis/zhihu/users/answers/list/?ref=gh-zhihu-api) | 按主页地址里的用户名取一页该知乎用户写的回答，从最新的开始。 | $0.002 一次 | `zhihu.users.answers.list` |
+| [知乎用户文章](https://dataxapi.com/zh/apis/zhihu/users/articles/list/?ref=gh-zhihu-api) | 按主页地址里的用户名取一页该知乎用户写的专栏文章，从最新的开始。 | $0.002 一次 | `zhihu.users.articles.list` |
+| [知乎用户粉丝列表](https://dataxapi.com/zh/apis/zhihu/users/followers/list/?ref=gh-zhihu-api) | 按主页地址里的用户名取一页关注该知乎用户的账号，每页 20 个：显示名、一句话介绍、头像、是不是机构号、粉丝数、回答数、文章数。 | $0.002 一次 | `zhihu.users.followers.list` |
+| [知乎用户资料](https://dataxapi.com/zh/apis/zhihu/users/get/?ref=gh-zhihu-api) | 按主页地址里的用户名取知乎用户资料：显示名、一句话介绍、是否认证、是不是机构号、粉丝数、回答数、文章数、IP 属地。 | $0.002 一次 | `zhihu.users.get` |
+| [知乎用户想法](https://dataxapi.com/zh/apis/zhihu/users/pins/list/?ref=gh-zhihu-api) | 按主页地址里的用户名取一页该知乎用户发的想法，从最新的开始：正文、图片、发布时间、点赞、评论、收藏、转发数。 | $0.002 一次 | `zhihu.users.pins.list` |
+| [知乎用户搜索](https://dataxapi.com/zh/apis/zhihu/users/search/?ref=gh-zhihu-api) | 按搜索词取一页知乎用户：显示名、是否认证、是不是机构号、粉丝数、回答数、文章数、获得的赞同数、最近一次发内容的时间。一句话介绍要看用户资料。 | $0.002 一次 | `zhihu.users.search` |
 
 ## 真实返回长什么样
 
@@ -184,4 +184,4 @@ No platform account, cookie or QR login. Paid per call from $0.002; errors are n
 
 MIT
 
-<sub>接口和价格取自 DataXAPI 的目录 720fc3ea8dadb865、价格版本 19；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-zhihu-api) 为准。</sub>
+<sub>接口和价格取自 DataXAPI 的目录 dc959672dd18e2d0、价格版本 21；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-zhihu-api) 为准。</sub>
