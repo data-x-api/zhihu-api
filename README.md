@@ -2,13 +2,13 @@
 
 **知乎数据 API · 知乎回答采集 · 知乎热榜 · 知乎文章和评论 · 知乎用户**
 
-这个仓库是 [DataXAPI](https://dataxapi.com/zh/?ref=gh-zhihu-api) 的知乎接口说明和能直接跑的脚本：16 个接口，一把 Key，按次付费，$0.002 起，**出错不收费**。不用登录平台账号，不用 Cookie，不开浏览器。
+这个仓库是 [DataXAPI](https://dataxapi.com/zh/?ref=gh-zhihu-api) 的知乎接口说明和能直接跑的脚本：18 个接口，一把 Key，按次付费，$0.002 起，**出错不收费**。不用登录平台账号，不用 Cookie，不开浏览器。
 
 [免费拿 Key：试用最多 333 次，不用绑卡](https://dataxapi.com/zh/signin/?button=gh-zhihu-api) · [全部接口文档](https://dataxapi.com/zh/apis/?ref=gh-zhihu-api) · [接进 AI（MCP）](#接进-aimcp) · [English](#english)
 
 最低充 $10，余额不过期；支持支付宝、微信支付和银行卡。
 
-## 全部 16 个接口
+## 全部 18 个接口
 
 ### 内容
 
@@ -28,6 +28,12 @@
 | 接口 | 拿到什么 | 价格 | 编号 |
 |---|---|---|---|
 | [知乎文章详情](https://dataxapi.com/zh/apis/zhihu/articles/get/?ref=gh-zhihu-api) | 按文章编号或链接取一篇知乎专栏文章：标题、正文、作者、赞同数、评论数、话题。 | $0.002 一次 | `zhihu.articles.get` |
+
+### 关键词
+
+| 接口 | 拿到什么 | 价格 | 编号 |
+|---|---|---|---|
+| [知乎搜索框联想词](https://dataxapi.com/zh/apis/zhihu/keywords/related/?ref=gh-zhihu-api) | 按关键词取知乎搜索框里输入这个词时给的联想词（下拉补全），按知乎列出的顺序排，一次约 10 个。只有词和名次，没有指数。 | $0.002 一次 | `zhihu.keywords.related` |
 
 ### 专栏
 
@@ -70,6 +76,12 @@
 | [知乎用户资料](https://dataxapi.com/zh/apis/zhihu/users/get/?ref=gh-zhihu-api) | 按主页地址里的用户名取知乎用户资料：显示名、一句话介绍、是否认证、是不是机构号、粉丝数、回答数、文章数、IP 属地。 | $0.002 一次 | `zhihu.users.get` |
 | [知乎用户想法](https://dataxapi.com/zh/apis/zhihu/users/pins/list/?ref=gh-zhihu-api) | 按主页地址里的用户名取一页该知乎用户发的想法，从最新的开始：正文、图片、发布时间、点赞、评论、收藏、转发数。 | $0.002 一次 | `zhihu.users.pins.list` |
 | [知乎用户搜索](https://dataxapi.com/zh/apis/zhihu/users/search/?ref=gh-zhihu-api) | 按搜索词取一页知乎用户：显示名、是否认证、是不是机构号、粉丝数、回答数、文章数、获得的赞同数、最近一次发内容的时间。一句话介绍要看用户资料。 | $0.002 一次 | `zhihu.users.search` |
+
+### 话题
+
+| 接口 | 拿到什么 | 价格 | 编号 |
+|---|---|---|---|
+| [知乎话题搜索](https://dataxapi.com/zh/apis/zhihu/topics/search/?ref=gh-zhihu-api) | 按搜索词取知乎上最相关的约 20 个话题：话题编号、名称、介绍、浏览数、问题数、关注人数。 | $0.002 一次 | `zhihu.topics.search` |
 
 ## 真实返回长什么样
 
@@ -184,4 +196,4 @@ No platform account, cookie or QR login. Paid per call from $0.002; errors are n
 
 MIT
 
-<sub>接口和价格取自 DataXAPI 的目录 0264e2d6dd4ff743、价格版本 23；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-zhihu-api) 为准。</sub>
+<sub>接口和价格取自 DataXAPI 的目录 830e89056c23be6e、价格版本 40；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-zhihu-api) 为准。</sub>
