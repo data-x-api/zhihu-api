@@ -2,13 +2,13 @@
 
 **知乎数据 API · 知乎回答采集 · 知乎热榜 · 知乎文章和评论 · 知乎用户**
 
-这个仓库是 [DataXAPI](https://dataxapi.com/zh/?ref=gh-zhihu-api) 的知乎接口说明和能直接跑的脚本：18 个接口，一把 Key，按次付费，$0.002 起，**出错不收费**。不用登录平台账号，不用 Cookie，不开浏览器。
+这个仓库是 [DataXAPI](https://dataxapi.com/zh/?ref=gh-zhihu-api) 的知乎接口说明和能直接跑的脚本：19 个接口，一把 Key，按次付费，$0.002 起，**出错不收费**。不用登录平台账号，不用 Cookie，不开浏览器。
 
 [免费拿 Key：试用最多 333 次，不用绑卡](https://dataxapi.com/zh/signin/?button=gh-zhihu-api) · [全部接口文档](https://dataxapi.com/zh/apis/?ref=gh-zhihu-api) · [接进 AI（MCP）](#接进-aimcp) · [English](#english)
 
 最低充 $10，余额不过期；支持支付宝、微信支付和银行卡。
 
-## 全部 18 个接口
+## 全部 19 个接口
 
 ### 内容
 
@@ -82,6 +82,12 @@
 | 接口 | 拿到什么 | 价格 | 编号 |
 |---|---|---|---|
 | [知乎话题搜索](https://dataxapi.com/zh/apis/zhihu/topics/search/?ref=gh-zhihu-api) | 按搜索词取知乎上最相关的约 20 个话题：话题编号、名称、介绍、浏览数、问题数、关注人数。 | $0.002 一次 | `zhihu.topics.search` |
+
+### zhida
+
+| 接口 | 拿到什么 | 价格 | 编号 |
+|---|---|---|---|
+| [知乎直答回答与引文](https://dataxapi.com/zh/apis/zhihu/zhida/get/?ref=gh-zhihu-api) | 查看知乎直答怎样回答一个问题，取回来源、引用的原句和推荐追问。 | $0.00918 一次 | `zhihu.zhida.get` |
 
 ## 真实返回长什么样
 
@@ -196,4 +202,4 @@ No platform account, cookie or QR login. Paid per call from $0.002; errors are n
 
 MIT
 
-<sub>接口和价格取自 DataXAPI 的目录 ade5a521af1ab953、价格版本 118；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-zhihu-api) 为准。</sub>
+<sub>接口和价格取自 DataXAPI 的目录 973ccc0e2a65106f、价格版本 120；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-zhihu-api) 为准。</sub>
