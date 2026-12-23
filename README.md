@@ -194,12 +194,162 @@ Cursor、Cherry Studio、WorkBuddy 等支持远程 MCP 的客户端：
 
 ## English
 
-Zhihu API: questions, answers, articles, comments, hot list and users, through one key, paid per call.
+The Zhihu API from DataXAPI searches Zhihu, the Chinese question-and-answer site, and reads questions, answers, articles, comments, the hot list and accounts as JSON. There are 19 endpoints from $0.002 a call, and you need no Zhihu account or cookie. Errors are not charged.
 
-No platform account, cookie or QR login. Paid per call from $0.002; errors are not charged. Free trial: up to 333 calls, no card. [Get a key](https://dataxapi.com/signin/?button=gh-zhihu-api) · [All endpoints](https://dataxapi.com/apis/?ref=gh-zhihu-api) · MCP: `https://api.dataxapi.com/mcp`.
+[Get a key](https://dataxapi.com/signin/?button=gh-zhihu-api) (free trial of up to 333 calls, no card) · [All endpoints](https://dataxapi.com/apis/?ref=gh-zhihu-api) · [Prices](https://dataxapi.com/prices.json?ref=gh-zhihu-api)
+
+### All 19 endpoints
+
+#### Posts
+
+| Endpoint | What you get | Price | ID |
+|---|---|---|---|
+| [Zhihu content search](https://dataxapi.com/apis/zhihu/posts/search/?ref=gh-zhihu-api) | Get a page of Zhihu answers and articles matching a search; either kind alone, by relevance, newest or most upvoted. | $0.002 a call | `zhihu.posts.search` |
+
+#### Questions
+
+| Endpoint | What you get | Price | ID |
+|---|---|---|---|
+| [Zhihu question answers](https://dataxapi.com/apis/zhihu/questions/answers/list/?ref=gh-zhihu-api) | Get the first 20 answers to a Zhihu question by ID or link, in Zhihu's own order: text, author, upvotes, comment and save counts. One page only. | $0.002 a call | `zhihu.questions.answers.list` |
+| [Zhihu question detail](https://dataxapi.com/apis/zhihu/questions/get/?ref=gh-zhihu-api) | Get one Zhihu question by ID or link: title, details, when it was asked, answer, follower and view counts. | $0.002 a call | `zhihu.questions.get` |
+
+#### Answers
+
+| Endpoint | What you get | Price | ID |
+|---|---|---|---|
+| [Zhihu answer comments](https://dataxapi.com/apis/zhihu/answers/comments/list/?ref=gh-zhihu-api) | Get a page of comments on a Zhihu answer: text, commenter, likes, reply count, time posted, IP location. | $0.002 a call | `zhihu.answers.comments.list` |
+| [Zhihu answer detail](https://dataxapi.com/apis/zhihu/answers/get/?ref=gh-zhihu-api) | Get one Zhihu answer by ID or link: its question, text, author, time posted. | $0.002 a call | `zhihu.answers.get` |
+
+#### Accounts
+
+| Endpoint | What you get | Price | ID |
+|---|---|---|---|
+| [Zhihu user answers](https://dataxapi.com/apis/zhihu/users/answers/list/?ref=gh-zhihu-api) | Get a page of the answers a Zhihu user has written, newest first. | $0.002 a call | `zhihu.users.answers.list` |
+| [Zhihu user articles](https://dataxapi.com/apis/zhihu/users/articles/list/?ref=gh-zhihu-api) | Get a page of the column articles a Zhihu user has written, newest first. | $0.002 a call | `zhihu.users.articles.list` |
+| [Zhihu user followers](https://dataxapi.com/apis/zhihu/users/followers/list/?ref=gh-zhihu-api) | Get a page of the accounts following a Zhihu user, 20 a page: name, headline, avatar, whether an organisation, follower count, answer and article counts. | $0.002 a call | `zhihu.users.followers.list` |
+| [Zhihu user profile](https://dataxapi.com/apis/zhihu/users/get/?ref=gh-zhihu-api) | Get a Zhihu user's profile by the handle in its address: name, headline, follower count, answer and article counts. It also says whether the user is verified or an organisation, and the IP location. | $0.002 a call | `zhihu.users.get` |
+| [Zhihu user pins](https://dataxapi.com/apis/zhihu/users/pins/list/?ref=gh-zhihu-api) | Get a page of the pins (short posts) a Zhihu user has posted, newest first: text, pictures, time posted, likes, comments, saves, reposts. | $0.002 a call | `zhihu.users.pins.list` |
+| [Zhihu user search](https://dataxapi.com/apis/zhihu/users/search/?ref=gh-zhihu-api) | Get a page of Zhihu users matching a search: name, follower count, answer and article counts. Each also says whether verified, whether an organisation, upvotes received and when they last posted. The headline is in the profile. | $0.002 a call | `zhihu.users.search` |
+
+#### Comments
+
+| Endpoint | What you get | Price | ID |
+|---|---|---|---|
+| [Zhihu comment replies](https://dataxapi.com/apis/zhihu/comments/replies/list/?ref=gh-zhihu-api) | Get a page of the replies under a top-level Zhihu comment: text, replier, likes, which comment each answers. Each reply also gives its IP location. | $0.002 a call | `zhihu.comments.replies.list` |
+
+#### Articles
+
+| Endpoint | What you get | Price | ID |
+|---|---|---|---|
+| [Zhihu article detail](https://dataxapi.com/apis/zhihu/articles/get/?ref=gh-zhihu-api) | Get one Zhihu column article by ID or link: title, text, author, upvotes, comment count, topics. | $0.002 a call | `zhihu.articles.get` |
+
+#### Search keywords
+
+| Endpoint | What you get | Price | ID |
+|---|---|---|---|
+| [Zhihu search suggestions](https://dataxapi.com/apis/zhihu/keywords/related/?ref=gh-zhihu-api) | Get the suggestions Zhihu's search box lists as a keyword is typed into it (autocomplete), in the order it lists them, about 10 at a time. The words and their places only, with no index. | $0.002 a call | `zhihu.keywords.related` |
+
+#### Columns
+
+| Endpoint | What you get | Price | ID |
+|---|---|---|---|
+| [Zhihu column articles](https://dataxapi.com/apis/zhihu/columns/articles/list/?ref=gh-zhihu-api) | Get a page of the articles in a Zhihu column by the column's ID: title, text, author, time published, upvotes, comment count. | $0.002 a call | `zhihu.columns.articles.list` |
+
+#### Pins (short posts)
+
+| Endpoint | What you get | Price | ID |
+|---|---|---|---|
+| [Zhihu pin detail](https://dataxapi.com/apis/zhihu/pins/get/?ref=gh-zhihu-api) | Get one Zhihu pin (short post) by ID or link: text, pictures, author, time posted, likes, comments, saves, reposts. | $0.002 a call | `zhihu.pins.get` |
+
+#### Trends and hot lists
+
+| Endpoint | What you get | Price | ID |
+|---|---|---|---|
+| [Zhihu hot list](https://dataxapi.com/apis/zhihu/trends/list/?ref=gh-zhihu-api) | Get Zhihu's hot list: the questions on it, their rank, heat (approximate), answer and follower counts, when each was asked, its summary and picture; an entry's ID is its question's. | $0.002 a call | `zhihu.trends.list` |
+
+#### Topics
+
+| Endpoint | What you get | Price | ID |
+|---|---|---|---|
+| [Zhihu topic search](https://dataxapi.com/apis/zhihu/topics/search/?ref=gh-zhihu-api) | Search Zhihu topics by terms, the 20 or so that match best: the topic's ID, name, introduction, views, questions and followers. | $0.002 a call | `zhihu.topics.search` |
+
+#### Zhida answers
+
+| Endpoint | What you get | Price | ID |
+|---|---|---|---|
+| [Zhihu Zhida answers and quotes](https://dataxapi.com/apis/zhihu/zhida/get/?ref=gh-zhihu-api) | Read a Zhihu Zhida answer with its sources, quoted passages and suggested follow-ups. | $0.00918 a call | `zhihu.zhida.get` |
+
+### Quick start
+
+[Create a key](https://dataxapi.com/signin/?button=gh-zhihu-api), then:
+
+```bash
+export DATAXAPI_API_KEY=dx_...
+curl -G "https://api.dataxapi.com/v1/zhihu/posts/search" \
+  -H "Authorization: Bearer $DATAXAPI_API_KEY" \
+  --data-urlencode 'query=咖啡机推荐'
+```
+
+The same call in Python:
+
+```python
+# pip install dataxapi
+from dataxapi import DataXAPI
+
+dx = DataXAPI()  # reads DATAXAPI_API_KEY
+result = dx.zhihu.posts.search(query="咖啡机推荐")
+print(result["data"])
+```
+
+Every endpoint answers in one shape: a list in `data.items` or one object in `data.item`, the next page in `page.next_cursor`, what the call cost in `meta.billing.amount`. A field the platform does not give is `null` and named in `meta.unavailable`.
+
+### Use it in Claude, Cursor or ChatGPT (MCP)
+
+Claude Code:
+
+```bash
+claude mcp add --transport http --scope user dataxapi https://api.dataxapi.com/mcp --header "Authorization: Bearer $DATAXAPI_API_KEY"
+```
+
+Cursor, in `~/.cursor/mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "dataxapi": {
+      "url": "https://api.dataxapi.com/mcp",
+      "headers": {
+        "Authorization": "Bearer dx_..."
+      }
+    }
+  }
+}
+```
+
+ChatGPT and Claude on the web or desktop: add a custom connector with the address `https://api.dataxapi.com/mcp` and sign in to DataXAPI when asked. No key to paste.
+
+Then ask in plain words, for example: "What do people on Zhihu say when asked which coffee machine to buy? Give me the main arguments." Your AI can look up endpoints and prices free before it spends anything.
+
+### Questions
+
+**Do I need a Zhihu account?**
+
+No. One DataXAPI key is all you need. You sign up with an email address or a Google account.
+
+**Am I charged when a call fails?**
+
+No, errors are not charged. `meta.billing.amount` in each answer is what that call cost, in US dollars.
+
+**How do I get the next page?**
+
+Where an answer has a `page.next_cursor`, send it back as `cursor` with the same parameters. Each page is a call of its own.
+
+**How is this different from Zhihu's own data platform?**
+
+[Zhihu's platform](https://developer.zhihu.com/) has search, a hot list and question answers, each under its own quota; [question answers](https://developer.zhihu.com/docs?key=question_answers) share a default of 100 a day. DataXAPI also reads articles, comments, columns and accounts, and a page of search results is $0.002.
 
 ## License
 
 MIT
 
-<sub>接口和价格取自 DataXAPI 的目录 2fc4129fe827083f、价格版本 121；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-zhihu-api) 为准。</sub>
+<sub>接口和价格取自 DataXAPI 的目录 903644e396e7436a、价格版本 131；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-zhihu-api) 为准。</sub>
