@@ -120,13 +120,13 @@ No. One DataXAPI key is all you need. You sign up with an email address or a Goo
 
 ### My Zhihu scraper stopped working: what now?
 
-2 routes need no scraper: Zhihu's own data platform, with search, a hot list and question answers under its own quotas, or a per-call data API. On the second, zhihu.posts.search gives about 18 answers and articles a page and zhihu.questions.answers.list the first 20 answers to a question with their text, each at $0.002, with one key and no account or cookie of yours.
+2 routes need no scraper: Zhihu's own data platform, with search, a hot list and question answers under its own quotas, or a per-call data API. On the second, zhihu.posts.search gives about 18 answers and articles a page and zhihu.questions.answers.list the first 20 answers to a question with their text, each at $0.002, with one key and no account or cookie of yours. DataXAPI reads Zhihu with 10+ endpoints, from $0.002 a call; failed calls are free. Trial credit: $0.1, charged at each endpoint’s price.
 
 The whole answer: https://dataxapi.com/answers/zhihu-scraper-not-working/?ref=gh-zhihu-api
 
 ### Zhihu MCP server for Claude and Cursor
 
-DataXAPI's MCP server has 10+ Zhihu endpoints: search of answers and articles, questions and their answers, comments and replies, columns, pins, users and the hot list. In Claude, Cursor or ChatGPT you ask in a sentence at $0.002 a call, with no Zhihu account of yours.
+DataXAPI's MCP server has 10+ Zhihu endpoints: search of answers and articles, questions and their answers, comments and replies, columns, pins, users and the hot list. In Claude, Cursor or ChatGPT you ask in a sentence at $0.002 a call, with no Zhihu account of yours. The $0.1 trial credit is spent at each endpoint’s price. Failed calls are free.
 
 The whole answer: https://dataxapi.com/answers/zhihu-mcp/?ref=gh-zhihu-api
 
@@ -152,4 +152,4 @@ Where an answer has a `page.next_cursor`, send it back as `cursor` with the same
 
 MIT
 
-<sub>Endpoints and prices from the DataXAPI catalog 2ab257e9aaf88344, price book 161; [dataxapi.com/apis](https://dataxapi.com/apis/?ref=gh-zhihu-api) has the current ones.</sub>
+<sub>Endpoints and prices from the DataXAPI catalog bcc5f20474afd972, price book 169; [dataxapi.com/apis](https://dataxapi.com/apis/?ref=gh-zhihu-api) has the current ones.</sub>

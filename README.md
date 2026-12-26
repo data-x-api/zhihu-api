@@ -117,37 +117,37 @@ Cursor、Cherry Studio、WorkBuddy 等支持远程 MCP 的客户端：
 
 ### 知乎数据接口有哪些？问题、回答、评论怎么取
 
-两条路：知乎数据开放平台有搜索、热榜和问题回答，按它的额度和价格走；第三方数据接口能读问题、回答全文、评论、专栏、想法和用户。DataXAPI 有十几个知乎接口，每次 $0.002 起，一把 Key，不用你的账号和 Cookie。
+两条路：知乎数据开放平台有搜索、热榜和问题回答，按它的额度和价格走；第三方数据接口能读问题、回答全文、评论、专栏、想法和用户。DataXAPI 有十几个知乎接口，每次 $0.002 起，一把 Key，不用你的账号和 Cookie。试用金 $0.1，按所选接口单价扣费，失败不收费。
 
 完整说明：https://dataxapi.com/zh/answers/zhihu-data-apis/?ref=gh-zhihu-api
 
 ### 知乎爬虫爬不了了怎么办
 
-不再自己爬，有 2 条路：知乎数据开放平台，有搜索、热榜和问题回答，按它的额度和价格走；或者按次计费的数据接口。后者用 zhihu.posts.search 搜回答和文章，一页约 18 条，用 zhihu.questions.answers.list 取问题排在前面的 20 条回答和正文，每次 $0.002，一把 Key，不用你的账号和 Cookie。
+不再自己爬，有 2 条路：知乎数据开放平台，有搜索、热榜和问题回答，按它的额度和价格走；或者按次计费的数据接口。后者用 zhihu.posts.search 搜回答和文章，一页约 18 条，用 zhihu.questions.answers.list 取问题排在前面的 20 条回答和正文，每次 $0.002，一把 Key，不用你的账号和 Cookie。DataXAPI 有十几个知乎接口，一次 $0.002 起，失败不收费。试用金 $0.1，能调几次取决于接口单价。
 
 完整说明：https://dataxapi.com/zh/answers/zhihu-scraper-not-working/?ref=gh-zhihu-api
 
 ### 热榜 API：抖音热搜、微博热搜、知乎热榜、B站热门怎么用程序取
 
-每个平台一个热榜接口，一次取整张榜：微博热搜 50 个词、知乎热榜、B站热搜和综合热门、抖音热搜榜、快手热榜、小红书热点。DataXAPI 一把 Key 都能调，微博、知乎、B站、抖音、快手每次 $0.002；不写代码的话，站上的免费热榜页每天更新。
+每个平台一个热榜接口，一次取整张榜：微博热搜 50 个词、知乎热榜、B站热搜和综合热门、抖音热搜榜、快手热榜、小红书热点。DataXAPI 一把 Key 都能调，微博、知乎、B站、抖音、快手每次 $0.002；不写代码的话，站上的免费热榜页每天更新。试用金 $0.1，按所选接口单价扣费，失败不收费。
 
 完整说明：https://dataxapi.com/zh/answers/china-trending-api/?ref=gh-zhihu-api
 
 ### 知乎 x-zse-96 是什么
 
-x-zse-96 是知乎网页版请求上带的签名请求头。我们没有查到知乎的公开说明，开源项目是给每个要签名的请求加上它。用数据接口不用自己处理：一个问题的回答一页 $0.002，你只带 Key 和问题。
+x-zse-96 是知乎网页版请求上带的签名请求头。我们没有查到知乎的公开说明，开源项目是给每个要签名的请求加上它。用数据接口不用自己处理：一个问题的回答一页 $0.002，你只带 Key 和问题。DataXAPI 有十几个知乎接口，一次 $0.002 起，失败不收费。试用金 $0.1，能调几次取决于接口单价。
 
 完整说明：https://dataxapi.com/zh/answers/zhihu-x-zse-96/?ref=gh-zhihu-api
 
 ### 知乎问题 ID、回答 ID 怎么找
 
-问题编号是链接 zhihu.com/question/ 后面的数字；回答编号是 /answer/ 后面的数字；专栏文章是 zhuanlan.zhihu.com/p/ 后面的数字；用户是主页 zhihu.com/people/ 后面的用户名（url_token）。DataXAPI 的知乎接口收编号，也收原样粘贴的链接，每次 $0.002。
+问题编号是链接 zhihu.com/question/ 后面的数字；回答编号是 /answer/ 后面的数字；专栏文章是 zhuanlan.zhihu.com/p/ 后面的数字；用户是主页 zhihu.com/people/ 后面的用户名（url_token）。DataXAPI 的知乎接口收编号，也收原样粘贴的链接，每次 $0.002。DataXAPI 有十几个知乎接口，一次 $0.002 起，失败不收费。试用金 $0.1，能调几次取决于接口单价。
 
 完整说明：https://dataxapi.com/zh/answers/zhihu-question-answer-id/?ref=gh-zhihu-api
 
 ### 知乎 MCP：在 Claude、Cursor 里查知乎问答
 
-DataXAPI 的 MCP 服务里有十几个知乎接口：搜回答和文章、问题和它的回答、评论和回复、专栏、想法、用户和热榜。接进 Claude、Cursor 或 ChatGPT 后用一句话查，每次 $0.002，不用你的知乎账号。
+DataXAPI 的 MCP 服务里有十几个知乎接口：搜回答和文章、问题和它的回答、评论和回复、专栏、想法、用户和热榜。接进 Claude、Cursor 或 ChatGPT 后用一句话查，每次 $0.002，不用你的知乎账号。试用金 $0.1，按所选接口单价扣费，失败不收费。
 
 完整说明：https://dataxapi.com/zh/answers/zhihu-mcp/?ref=gh-zhihu-api
 
@@ -181,4 +181,4 @@ DataXAPI 的 MCP 服务里有十几个知乎接口：搜回答和文章、问题
 
 MIT
 
-<sub>接口和价格取自 DataXAPI 的目录 2ab257e9aaf88344、价格版本 161；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-zhihu-api) 为准。</sub>
+<sub>接口和价格取自 DataXAPI 的目录 bcc5f20474afd972、价格版本 169；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-zhihu-api) 为准。</sub>
