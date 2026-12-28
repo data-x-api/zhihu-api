@@ -4,7 +4,7 @@
 
 用代码或 AI 取知乎的公开数据：按关键词搜问题、回答和文章，读一篇回答或文章的全文，导出评论，取知乎热榜和任意用户的回答、文章。19 个接口，一把 [DataXAPI](https://dataxapi.com/zh/?ref=gh-zhihu-api) Key 都能调，按次付费，$0.002 起，**出错不收费**。不用登录平台账号，不用 Cookie，不开浏览器。
 
-[免费拿 Key：注册送 $0.10 试用，在这里最多 50 次，不用绑卡](https://dataxapi.com/zh/signin/?button=gh-zhihu-api) · [全部接口文档](https://dataxapi.com/zh/apis/?ref=gh-zhihu-api) · [接进 AI（MCP）](#接进-aimcp)。最低充 $10，余额不过期；支持支付宝、微信支付和银行卡。
+[免费拿 Key：注册送 $0.10 试用，在这里最多 50 次，不用绑卡](https://dataxapi.com/zh/signin/?button=gh-zhihu-api) · [全部接口文档](https://dataxapi.com/zh/apis/?ref=gh-zhihu-api) · [一条命令接进 AI](#让-ai-直接用一条命令接好)。最低充 $10，余额不过期；支持支付宝、微信支付和银行卡。
 
 ## 能用来做什么
 
@@ -16,6 +16,20 @@
 | 知乎文章转 Markdown | [`zhihu.articles.get`](https://dataxapi.com/zh/apis/zhihu/articles/get/?ref=gh-zhihu-api) | $0.002 一次 | [看教程](https://github.com/data-x-api/dataxapi/blob/main/docs/zh/guides/zhihu-article-to-markdown.md) |
 | 导出一个回答下的评论 | [`zhihu.answers.comments.list`](https://dataxapi.com/zh/apis/zhihu/answers/comments/list/?ref=gh-zhihu-api) | $0.002 一次 |  |
 | 取一个用户写过的回答 | [`zhihu.users.answers.list`](https://dataxapi.com/zh/apis/zhihu/users/answers/list/?ref=gh-zhihu-api) | $0.002 一次 |  |
+
+## 让 AI 直接用：一条命令接好
+
+WorkBuddy、Claude Code、Codex、Cursor 都能这样接。[先注册](https://dataxapi.com/zh/signin/?button=gh-zhihu-api)（免费试用，不用绑卡），电脑装好 Node.js 20 以上，把要接的客户端打开过一次再退出，然后在终端运行：
+
+```bash
+npx -y dataxapi@latest connect
+```
+
+核对浏览器里的验证码，点同意就接好了，不用复制 Key。它先备份原来的配置，只加 DataXAPI 这一项；想撤销，末尾加 `--undo`。重开客户端，直接说：
+
+> 搜知乎上“第一台咖啡机怎么选”的回答，读赞最多的 5 篇，列出主要观点和分歧
+
+查接口和价格免费，可以让它先报价再取。别的客户端看[手动配置](#接进-aimcp)。
 
 ## 不写代码：网页上先免费导出
 
@@ -98,7 +112,7 @@ print(result["meta"]["billing"]["amount"])
 
 ## 接进 AI（MCP）
 
-Claude Code：
+一条命令接好的办法在[上面](#让-ai-直接用一条命令接好)。要自己配，先拿 Key。Claude Code：
 
 ```bash
 claude mcp add --transport http --scope user dataxapi https://api.dataxapi.com/mcp --header "Authorization: Bearer $DATAXAPI_API_KEY"
@@ -189,4 +203,4 @@ DataXAPI 的 MCP 服务里有十几个知乎接口：搜回答和文章、问题
 
 MIT
 
-<sub>接口和价格取自 DataXAPI 的目录 1c94505808e40aac、价格版本 190；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-zhihu-api) 为准。</sub>
+<sub>接口和价格取自 DataXAPI 的目录 9194569bbaff070c、价格版本 191；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-zhihu-api) 为准。</sub>
