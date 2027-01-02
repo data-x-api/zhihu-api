@@ -151,7 +151,7 @@ Cursor、Cherry Studio、WorkBuddy 等支持远程 MCP 的客户端：
 
 ### 热榜 API：抖音热搜、微博热搜、知乎热榜、B站热门怎么用程序取
 
-每个平台一个热榜接口，一次取整张榜：微博热搜 50 个词、知乎热榜、B站热搜和综合热门、抖音热搜榜、快手热榜、小红书热点。DataXAPI 一把 Key 都能调，微博、知乎、B站、抖音、快手每次 $0.002；不写代码的话，站上的免费热榜页每天更新。试用金 $0.1，按所选接口单价扣费，失败不收费。
+每个平台一个热榜接口，一次取整张榜：微博热搜 50 个词、知乎热榜、B站热搜和综合热门、抖音热搜榜、快手热榜、小红书热点。小红书仅提供创作灵感榜，搜索热榜 hot_search 因内容长期未更新暂停提供。微博、知乎、B站、抖音、快手每次 $0.002；不写代码的话，站上的免费热榜页标有读取时间。试用金 $0.1，按所选接口单价扣费，失败不收费。
 
 完整说明：https://dataxapi.com/zh/answers/china-trending-api/?ref=gh-zhihu-api
 
@@ -203,4 +203,4 @@ DataXAPI 的 MCP 服务里有十几个知乎接口：搜回答和文章、问题
 
 MIT
 
-<sub>接口和价格取自 DataXAPI 的目录 d47997e3f68b38b0、价格版本 197；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-zhihu-api) 为准。</sub>
+<sub>接口和价格取自 DataXAPI 的目录 b69f90945cac4a0f、价格版本 202；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-zhihu-api) 为准。</sub>
